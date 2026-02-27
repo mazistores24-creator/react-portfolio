@@ -1,0 +1,150 @@
+/* TestimonialSlider.css */
+
+.testimonial-section {
+  min-height: 100vh;
+  padding: 3rem 0;
+  background-color: #000;
+  color: #fff;
+}
+
+.section-title {
+  font-size: 0.875rem;
+  letter-spacing: 0.15em;
+  color: #9ca3af;
+  margin-bottom: 2rem;
+}
+
+.nav-arrows {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  margin-bottom: 2rem;
+}
+
+.nav-btn {
+  width: 48px;
+  height: 48px;
+  border: 1px solid #374151;
+  background-color: transparent;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+  border-color: #d97706;
+  background-color: rgba(217, 119, 6, 0.1);
+}
+
+.testimonial-card {
+  background: linear-gradient(to bottom, #27272a, #000);
+
+  padding: 2.5rem;
+  height: 100%;
+  position: relative;
+}
+.testimonial-card:hover {
+  border-top: 4px solid #06cbd9;
+}
+.quote-icon {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 1.5rem;
+}
+
+.quote-icon svg {
+  width: 4rem;
+  height: 4rem;
+  fill: #06cbd9;
+}
+
+.testimonial-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.testimonial-title {
+  color: #9ca3af;
+  font-weight: 400;
+}
+
+.testimonial-content {
+  color: #d1d5db;
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+.scroll-top-btn {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 56px;
+  height: 56px;
+  background-color: #d97706;
+  border: none;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+.scroll-top-btn:hover {
+  background-color: black;
+}
+
+.scroll-top-btn.hidden {
+  opacity: 0;
+  transform: translateY(1rem);
+  pointer-events: none;
+}
+
+.mobile-nav {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.mobile-nav-btn {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #374151;
+  background-color: transparent;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.mobile-nav-btn:hover {
+  border-color: #d97706;
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+  .section-title {
+    margin-bottom: 3rem;
+  }
+
+  .testimonial-card {
+    padding: 2.5rem;
+  }
+
+  .quote-icon svg {
+    width: 4rem;
+    height: 4rem;
+  }
+
+  .testimonial-name {
+    font-size: 1.5rem;
+  }
+}

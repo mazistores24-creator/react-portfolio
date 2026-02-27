@@ -1,0 +1,36 @@
+body{
+  background-color: black;
+}
+p{
+  color: aqua;
+}
+
+#Con-2{
+  color: aqua;
+  border-color: antiquewhite;
+   background-color: aliceblue;
+   border-radius: 5rem;
+     border-style: none;
+    height: 60px;
+   width: 300px;
+  
+}
+
+img{
+  height: 500px;
+}
+
+#Con-3{
+color: aqua;
+  border-color: antiquewhite;
+   background-color: aliceblue;
+   border-radius: 5rem;
+     border-style: none;
+     height: 60px;
+     width: 300px;
+}
+
+#btt{
+background-color: aliceblue;
+border-radius: 5rem;
+}
